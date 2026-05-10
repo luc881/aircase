@@ -1,0 +1,55 @@
+<svg width="400" height="400" viewBox="0 0 400 400" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>AirCare logo</title>
+  <defs>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1565C0"/>
+      <stop offset="100%" stop-color="#00BCD4"/>
+    </linearGradient>
+    <linearGradient id="lungL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#29B6F6"/>
+      <stop offset="100%" stop-color="#0277BD"/>
+    </linearGradient>
+    <linearGradient id="lungR" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00BCD4"/>
+      <stop offset="100%" stop-color="#00838F"/>
+    </linearGradient>
+    <linearGradient id="inhalerG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E0F7FA"/>
+      <stop offset="100%" stop-color="#4DD0E1"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="200" cy="200" r="172" fill="white"/>
+  <circle cx="200" cy="200" r="172" fill="#E3F8FD" opacity="0.6"/>
+  <circle cx="200" cy="200" r="172" fill="none" stroke="url(#ringGrad)" stroke-width="9"/>
+
+  <path d="M198 92 C185 92 162 102 147 124 C130 148 124 178 123 205 C121 234 126 260 138 278 C148 293 163 302 177 301 C190 300 200 288 200 272 L200 92Z" fill="url(#lungL)"/>
+  <path d="M198 108 C188 112 172 126 163 150 C154 175 153 204 157 228 C161 248 170 263 179 268 C186 272 195 268 198 258 L198 108Z" fill="white" opacity="0.22"/>
+  <path d="M178 155 Q168 180 165 212" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+  <path d="M172 185 Q162 205 161 228" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" opacity="0.35"/>
+
+  <path d="M202 92 C215 92 238 102 253 124 C270 148 276 178 277 205 C279 234 274 260 262 278 C252 293 237 302 223 301 C210 300 200 288 200 272 L200 92Z" fill="url(#lungR)"/>
+  <path d="M202 108 C212 112 228 126 237 150 C246 175 247 204 243 228 C239 248 230 263 221 268 C214 272 205 268 202 258 L202 108Z" fill="white" opacity="0.18"/>
+  <path d="M222 155 Q232 180 235 212" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/>
+  <path d="M228 185 Q238 205 239 228" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" opacity="0.3"/>
+
+  <rect x="196" y="78" width="8" height="52" rx="4" fill="#1565C0" opacity="0.5"/>
+  <path d="M200 130 Q182 140 168 147" fill="none" stroke="#1565C0" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+  <path d="M200 130 Q218 140 232 147" fill="none" stroke="#00838F" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+
+  <rect x="182" y="182" width="10" height="10" rx="3" fill="#0288D1"/>
+  <rect x="178" y="190" width="20" height="15" rx="5" fill="#B2EBF2" stroke="#4DD0E1" stroke-width="1.5"/>
+  <rect x="175" y="203" width="26" height="52" rx="8" fill="url(#inhalerG)" stroke="#4DD0E1" stroke-width="1.8"/>
+  <rect x="169" y="246" width="38" height="12" rx="6" fill="#80DEEA" stroke="#4DD0E1" stroke-width="1.5"/>
+  <line x1="180" y1="222" x2="196" y2="222" stroke="#29B6F6" stroke-width="1.5" opacity="0.7"/>
+  <line x1="180" y1="232" x2="196" y2="232" stroke="#29B6F6" stroke-width="1.5" opacity="0.7"/>
+  <circle cx="160" cy="251" r="3" fill="#29B6F6" opacity="0.65"/>
+  <circle cx="153" cy="244" r="2" fill="#29B6F6" opacity="0.45"/>
+  <circle cx="156" cy="259" r="2" fill="#29B6F6" opacity="0.4"/>
+
+  <path d="M200 310 C200 310 185 295 176 286 C166 276 167 261 176 255 C182 251 190 253 196 260 C198 263 200 268 200 268 C200 268 202 263 204 260 C210 253 218 251 224 255 C233 261 234 276 224 286 C215 295 200 310 200 310Z" fill="#1565C0"/>
+
+  <circle cx="260" cy="128" r="5.5" fill="#29B6F6" opacity="0.6"/>
+  <circle cx="274" cy="150" r="3.5" fill="#29B6F6" opacity="0.45"/>
+  <circle cx="266" cy="113" r="2.5" fill="#29B6F6" opacity="0.5"/>
+</svg>
