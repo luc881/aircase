@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "563263022240",
+    "project_id": "aircare-55930",
+    "storage_bucket": "aircare-55930.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:563263022240:android:3a7e966b43a8d7590615c5",
+        "android_client_info": {
+          "package_name": "com.example.aircase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZqvdBDDXU-LI4VOwr5Cb5jDO5OUzp7DY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
